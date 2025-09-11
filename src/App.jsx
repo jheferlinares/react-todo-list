@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import { NewTodoForm } from "./NewTodoForm"
 import "./styles.css"
-import { TodoList } from "./todoList"
+import { TodoList } from "./TodoList"
 
 export default function App() {
   const [todos, setTodos] = useState(() => {
